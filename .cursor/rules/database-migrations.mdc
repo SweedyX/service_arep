@@ -1,0 +1,49 @@
+---
+description: Database migration rules for Laravel + MySQL
+globs: backend/database/migrations/**/*.php, backend/app/Models/**/*.php
+alwaysApply: false
+---
+
+# Database Migration Rules
+
+## Core Principle
+
+**Every change to the database structure MUST be done through new migrations.** Never modify the database schema manually or edit existing migrations that have already been run.
+
+## Rules
+
+1. **New migrations for schema changes**
+   - Adding/removing tables → create a new migration
+   - Adding/removing columns → create a new migration
+   - Modifying column types → create a new migration
+   - Adding indexes or foreign keys → create a new migration
+
+2. **Migration commands**
+   ```bash
+   # Create a new migration
+   php artisan make:migration create_table_name_table
+
+   # Create migration + model
+   php artisan make:model ModelName -m
+
+   # Run migrations
+   php artisan migrate
+
+   # Rollback last batch
+   php artisan migrate:rollback
+   ```
+
+3. **Use Eloquent ORM**
+   - All database access goes through Eloquent models
+   - Define relationships in models (hasMany, belongsTo, etc.)
+   - Use mass assignment protection with `$fillable` or `$guarded`
+
+4. **MySQL specifics**
+   - Use `utf8mb4` charset and `utf8mb4_unicode_ci` collation
+   - Prefer `unsignedBigInteger` for foreign keys
+   - Use `timestamps()` for created_at/updated_at
+
+5. **Never**
+   - Edit migrations that have been committed and run
+   - Use raw SQL for schema changes (use migration methods)
+   - Skip migrations for "quick fixes"

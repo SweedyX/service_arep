@@ -1,0 +1,31 @@
+# Dependencies
+backend/vendor/
+frontend/node_modules/
+
+# Environment
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Build outputs
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Laravel
+backend/storage/*.key
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*

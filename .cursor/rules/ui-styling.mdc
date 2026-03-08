@@ -1,0 +1,32 @@
+---
+description: UI styling - professional, polished, essentially animated
+alwaysApply: true
+---
+
+# UI Styling Standards
+
+## Principle
+
+**Wonderful but professional**: Polished, clean, trustworthy. Avoid playful or gimmicky visuals.
+
+**Essentially animated**: Animations are core to the experience, not optional. Use them purposefully.
+
+## When to Animate
+
+- **Page/component entry**: Fade-in, subtle slide-up on mount
+- **Form feedback**: Focus rings, error states (fade-in message)
+- **Buttons and inputs**: Hover/focus transitions, subtle scale or color shifts
+- **Loading states**: Spinner or skeleton with smooth transitions
+
+## Tools
+
+- Tailwind: `transition`, `transition-*`, `duration-*`, `animate-*`
+- Custom `@keyframes` in CSS when needed
+- Framer Motion: use for orchestrated entry/stagger, AnimatePresence, and micro-interactions (whileHover, whileTap) when building wonderful, polished UIs
+- Lucide React: use for consistent, professional icons
+
+## Restraint
+
+- Smooth, purposeful motion only
+- Avoid excessive or distracting animation
+- Keep durations short (150–300ms for micro-interactions, 300–500ms for entries)

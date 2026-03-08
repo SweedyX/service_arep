@@ -1,0 +1,53 @@
+---
+description: AREPO V2 project structure and conventions
+alwaysApply: true
+---
+
+# AREPO V2 Project Overview
+
+## Stack
+
+- **Frontend**: React + TypeScript + Tailwind CSS (Vite)
+- **Backend**: Laravel (API-only, no views)
+- **Database**: MySQL + Laravel Eloquent ORM
+
+## Structure
+
+```
+PRJ AREPO V2/
+├── backend/          # Laravel API
+│   ├── app/
+│   ├── database/migrations/
+│   └── routes/api.php
+├── frontend/         # React SPA
+│   └── src/
+└── .cursor/rules/
+```
+
+## Running the Project
+
+**Backend** (from project root):
+```bash
+cd backend
+php artisan serve
+# API at http://localhost:8000
+```
+
+**Frontend**:
+```bash
+cd frontend
+npm run dev
+# App at http://localhost:5173
+```
+
+**Database**: Create MySQL database `arepo`, then run:
+```bash
+cd backend
+php artisan migrate
+```
+
+## API Convention
+
+- All API routes are under `/api/*`
+- Health check: `GET /api/health`
+- Use JSON responses only
