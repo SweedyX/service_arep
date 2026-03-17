@@ -24,8 +24,7 @@ export default function Dashboard() {
             <button
               type="button"
               onClick={() => logout()}
-              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-slate-200 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-800 transition-colors duration-200"
-            >
+              className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-slate-200 text-xs font-medium text-slate-600 hover:bg-slate-50 hover:text-slate-800 transition-colors duration-200">
               Déconnexion
             </button>
           </div>
@@ -34,17 +33,17 @@ export default function Dashboard() {
               <>
                 <div className="rounded-2xl border border-slate-100 bg-slate-50/60 p-5">
                   <h2 className="text-sm font-semibold text-slate-800 mb-1.5">
-                    Vue d&apos;ensemble administrateur
+                    Vue d'ensemble administrateur
                   </h2>
                   <p className="text-xs text-slate-500 mb-3">
                     Utilisez ce tableau de bord pour accéder rapidement à la
-                    gestion des appels d&apos;offres et des sociétés offrantes.
+                    gestion des appels d'offres et des sociétés offrantes.
                   </p>
                   <a
                     href="/appels-offres"
                     className="inline-flex items-center justify-center px-3 py-1.5 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-green-600 to-emerald-600 hover:from-green-700 hover:to-emerald-700 shadow-sm"
                   >
-                    Accéder aux appels d&apos;offres
+                    Accéder aux appels d'offres
                   </a>
                 </div>
                 <div className="rounded-2xl border border-emerald-50 bg-emerald-50/60 p-5">
@@ -53,7 +52,7 @@ export default function Dashboard() {
                   </h2>
                   <p className="text-xs text-emerald-700">
                     Ce compte dispose des droits administrateur. Gérez les
-                    appels d&apos;offres avec attention : les modifications
+                    appels d'offres avec attention : les modifications
                     impactent tous les utilisateurs de la plateforme.
                   </p>
                 </div>
